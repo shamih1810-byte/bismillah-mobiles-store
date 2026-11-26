@@ -1,0 +1,1 @@
+{"name":"bismillah-mobiles","private":true,"type":"module","scripts":{"dev":"node dev.mjs","build":"node build.mjs"},"engines":{"node":">=22"}}

@@ -1,0 +1,86 @@
+{
+  "products": [
+    {
+      "name": "Pro Smartphone",
+      "category": "Smartphones",
+      "detail": "Lavender · Premium collection",
+      "price": 59999,
+      "img": "/assets/phone.svg",
+      "tag": "THE SPOTLIGHT",
+      "id": "product-0",
+      "sample": true
+    },
+    {
+      "name": "Everyday Smartphone",
+      "category": "Smartphones",
+      "detail": "Graphite · Everyday collection",
+      "price": 24999,
+      "img": "/assets/phone-dark.svg",
+      "tag": "EXPLORE",
+      "id": "product-1",
+      "sample": true
+    },
+    {
+      "name": "Wireless Earbuds",
+      "category": "Audio",
+      "detail": "White · Wireless audio",
+      "price": 2499,
+      "img": "/assets/audio.svg",
+      "tag": "DAILY ESSENTIAL",
+      "id": "product-2",
+      "sample": true
+    },
+    {
+      "name": "Everyday Smartwatch",
+      "category": "Wearables",
+      "detail": "Lavender · Wearable collection",
+      "price": 3999,
+      "img": "/assets/watch.svg",
+      "tag": "STYLE MEETS TECH",
+      "id": "product-3",
+      "sample": true
+    },
+    {
+      "name": "USB-C Wall Charger",
+      "category": "Accessories",
+      "detail": "White · Charging essentials",
+      "price": 999,
+      "img": "/assets/charger.svg",
+      "tag": "POWER UP",
+      "id": "product-4",
+      "sample": true
+    },
+    {
+      "name": "Magnetic Phone Case",
+      "category": "Accessories",
+      "detail": "Lilac · Protective accessories",
+      "price": 699,
+      "img": "/assets/case.svg",
+      "tag": "A LITTLE PROTECTION",
+      "id": "product-5",
+      "sample": true
+    }
+  ],
+  "slides": [
+    {
+      "id": "product-0",
+      "title": "The Pro upgrade."
+    },
+    {
+      "id": "product-2",
+      "title": "Sound without strings."
+    },
+    {
+      "id": "product-3",
+      "title": "Time for something new."
+    }
+  ],
+  "featured": [
+    "product-0",
+    "product-1",
+    "product-2",
+    "product-3",
+    "product-4",
+    "product-5"
+  ]
+}

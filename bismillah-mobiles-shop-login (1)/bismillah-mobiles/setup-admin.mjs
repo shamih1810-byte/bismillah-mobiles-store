@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import {randomBytes,randomUUID} from 'node:crypto';
+import {createInterface} from 'node:readline/promises';
+const terminal=createInterface({input:process.stdin,output:process.stdout});
+const email=(await terminal.question('Shop admin email: ')).trim().toLowerCase();
+terminal.close();
+if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) throw Error('Enter a valid email.');
+const dir='.local',path=dir+'/auth.json';
+fs.mkdirSync(dir,{recursive:true});
+const config=fs.existsSync(path)?JSON.parse(fs.readFileSync(path)):{accounts:{},secret:randomBytes(32).toString('hex')};
+const password=randomBytes(18).toString('base64url');
+const salt=randomBytes(16).toString('hex');
+const {pbkdf2Sync}=await import('node:crypto');
+config.accounts[email]={salt,hash:pbkdf2Sync(password,salt,100000,32,'sha256').toString('hex'),revision:randomUUID()};
+fs.writeFileSync(path,JSON.stringify(config),{mode:0o600});
+console.log('Save this password in your password manager:',password,'\nRestart npm run dev to use these credentials.');

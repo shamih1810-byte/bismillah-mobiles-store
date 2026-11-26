@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop products | Bismillah Mobiles</title>
+  <meta name="description" content="Explore phones, audio, wearables and everyday accessories at Bismillah Mobiles.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="showcase.css">
+  <meta name="theme-color" content="#26303c">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+</head>
+<body class="shop-page">
+<div class="topline">
+  A little upgrade. A whole lot of possibilities. 
+  <a href="shop.html">Explore the collection</a>
+</div>
+
+<header>
+  <a class="logo" href="/">
+    <img class="shop-logo" src="/assets/shop-logo.png" alt="Bismillah Mobiles">
+  </a>
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="shop.html" class="active">Shop products</a>
+    <details class="category-menu">
+      <summary>Categories</summary>
+      <div>
+        <a href="shop.html?category=Smartphones">Smartphones</a>
+        <a href="shop.html?category=Audio">Audio</a>
+        <a href="shop.html?category=Wearables">Wearables</a>
+        <a href="shop.html?category=Accessories">Accessories</a>
+      </div>
+    </details>
+    <a href="/#spotlight">Spotlight</a>
+    <a href="#contact" data-contact>Our store</a>
+    <button class="nav-contact-link mobile-only" data-contact>Contact</button>
+  </nav>
+
+  <div class="header-actions">
+    <button class="search-trigger" aria-label="Search products">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
+    </button>
+    <button class="cart-trigger" id="cart-trigger-btn" aria-label="Shopping Cart">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="9" cy="21" r="1"></circle>
+        <circle cx="20" cy="21" r="1"></circle>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+      </svg>
+      <span class="cart-badge" id="cart-count-badge">0</span>
+    </button>
+    <button class="customer-btn" id="customer-account-btn" aria-label="Customer account">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+        <circle cx="12" cy="7" r="4"></circle>
+      </svg>
+      <span id="customer-account-label">Log in</span>
+    </button>
+    <button class="contact-btn" data-contact>Get in touch</button>
+  </div>
+
+  <form action="shop.html" role="search" class="mobile-search">
+    <input type="search" name="q" placeholder="Search phones and accessories" aria-label="Search phones and accessories">
+    <button aria-label="Submit search">Search</button>
+  </form>
+</header>
+
+<main>
+  <section id="collection" class="collection">
+    <div class="section-head">
+      <div class="section-kicker">THE COLLECTION</div>
+      <div class="heading-row">
+        <div>
+          <h1>Shop products</h1>
+          <p>From your next phone to the little extras.</p>
+        </div>
+      </div>
+    </div>
+    <div class="filter-row">
+      <div class="filters" aria-label="Product categories">
+        <button class="selected" data-filter="All products">All products</button>
+        <button data-filter="Smartphones">Smartphones</button>
+        <button data-filter="Audio">Audio</button>
+        <button data-filter="Wearables">Wearables</button>
+        <button data-filter="Accessories">Accessories</button>
+      </div>
+      <span id="count">6 products</span>
+    </div>
+    <div id="products" class="products"></div>
+    <!--NOTE-->
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-panel">
+    <a class="footer-brand" href="/">
+      <img class="footer-logo" src="/assets/shop-logo.png" alt="Bismillah Mobiles">
+      <span class="footer-shop-name">Bismillah Mobiles</span>
+    </a>
+    <nav class="footer-nav" aria-label="Footer links">
+      <a href="/">Home</a>
+      <a href="shop.html">Explore products</a>
+      <a href="#contact" data-contact>Our store</a>
+      <a href="https://maps.app.goo.gl/huuHxYB6mDpQHqQE8" target="_blank" rel="noopener">Get directions</a>
+    </nav>
+    <div class="footer-icons-row">
+      <a href="tel:+919486475357" class="footer-icon-link" aria-label="Call 94864 75357" title="Call 94864 75357">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <a href="https://wa.me/917708277641" target="_blank" rel="noopener" class="footer-icon-link" aria-label="WhatsApp 77082 77641" title="WhatsApp 77082 77641">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.886-9.886 9.886m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.05 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      </a>
+      <a href="https://www.instagram.com/bismillahmobiles2015/" target="_blank" rel="noopener" class="footer-icon-link" aria-label="Bismillah Mobiles on Instagram" title="Bismillah Mobiles on Instagram">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- Modals -->
+<!-- Product details dialog -->
+<dialog id="details">
+  <button class="close" aria-label="Close dialog">×</button>
+  <div id="dialog-content"></div>
+</dialog>
+
+<!-- Shopping Cart Dialog -->
+<dialog id="cart-dialog" class="drawer-dialog" aria-label="Shopping Cart">
+  <div class="drawer-header">
+    <h2>Shopping Cart (<span id="cart-drawer-count">0</span>)</h2>
+    <button class="close-drawer" aria-label="Close cart">×</button>
+  </div>
+  <div id="cart-items-container" class="cart-items-list"></div>
+  <div id="cart-notification" class="cart-alert" hidden></div>
+  <div class="drawer-footer" id="cart-drawer-footer">
+    <div class="cart-summary-line">
+      <span>Estimated Total:</span>
+      <strong id="cart-total-amount">₹0</strong>
+    </div>
+    <button id="send-whatsapp-checkout-btn" class="button primary checkout-btn">Send cart to shop on WhatsApp</button>
+  </div>
+</dialog>
+
+<!-- Customer Signup / Login Dialog -->
+<dialog id="customer-auth-dialog" class="auth-dialog" aria-label="Customer account">
+  <button class="close-auth" aria-label="Close dialog">×</button>
+  <div id="customer-auth-content">
+    <h2 id="auth-heading" class="auth-heading">Create an account</h2>
+    
+    <!-- Sign up form -->
+    <form id="signup-form" class="auth-form">
+      <label>Full name
+        <input name="name" required maxlength="100">
+      </label>
+      <label>Phone number
+        <input name="phone" required type="tel" pattern="[0-9+\s-]{10,15}">
+      </label>
+      <label>Email address
+        <input name="email" required type="email">
+      </label>
+      <label>Password
+        <input name="password" required type="password" minlength="6">
+      </label>
+      <button type="submit" class="button primary auth-submit-btn">Create account & review enquiry</button>
+      <p class="auth-switch">Already have an account? <button type="button" class="text-switch" id="switch-to-login">Log in</button></p>
+      <output class="auth-status"></output>
+    </form>
+
+    <!-- Log in form -->
+    <form id="login-form" class="auth-form" hidden inert>
+      <label>Email address
+        <input name="email" required type="email">
+      </label>
+      <label>Password
+        <input name="password" required type="password">
+      </label>
+      <button type="submit" class="button primary auth-submit-btn" id="login-submit-btn">Log in</button>
+      <p class="auth-switch">Don’t have an account? <button type="button" class="text-switch" id="switch-to-signup">Sign up</button></p>
+      <output class="auth-status"></output>
+    </form>
+
+    <!-- Signed in profile view -->
+    <div id="customer-profile-view" hidden>
+      <div class="profile-card">
+        <h3>Signed in as <span id="profile-name"></span></h3>
+        <p><strong>Phone number:</strong> <span id="profile-phone"></span></p>
+        <p><strong>Email:</strong> <span id="profile-email"></span></p>
+      </div>
+      <div class="profile-actions">
+        <button type="button" class="button primary" id="profile-continue-cart">Return to cart</button>
+        <button type="button" class="button secondary" id="customer-logout-btn">Log out</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- WhatsApp Preview Dialog -->
+<dialog id="whatsapp-preview-dialog" class="preview-dialog" aria-label="WhatsApp Enquiry Preview">
+  <button class="close-preview" aria-label="Close dialog">×</button>
+  <div class="preview-header">
+    <span class="section-kicker">WHATSAPP ENQUIRY PREVIEW</span>
+    <h2>Review before opening WhatsApp</h2>
+    <p>Check the products and your callback information below. Tapping continue will launch WhatsApp with this message prepared.</p>
+  </div>
+  <div class="whatsapp-bubble">
+    <pre id="whatsapp-message-text"></pre>
+  </div>
+  <div class="preview-actions">
+    <a id="whatsapp-proceed-link" class="button primary whatsapp-btn" target="_blank" rel="noopener">Continue to WhatsApp</a>
+    <button type="button" class="button secondary" id="whatsapp-back-btn">Back to cart</button>
+  </div>
+  <small class="whatsapp-note">Your cart remains saved in your browser when you return.</small>
+</dialog>
+
+<!-- Search Panel Dialog -->
+<dialog id="search-panel" aria-label="Search the catalogue">
+  <form action="shop.html">
+    <label for="query">Search products</label>
+    <input type="search" name="q" id="query" placeholder="Try earbuds or charger" required>
+    <button class="button primary">Search</button>
+    <button type="button" class="dismiss">Cancel</button>
+  </form>
+</dialog>
+
+<div class="page-loader" aria-hidden="true"><i></i></div>
+
+<!--CATALOG-->
+<script src="app.js"></script>
+<script src="navigation.js"></script>
+<script>
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(()=>{});
+</script>
+</body>
+</html>
